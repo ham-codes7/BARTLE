@@ -2,9 +2,9 @@
   "submission_version": "apctt-submission-v3",
   "team": "JSON-Derulo",
   "package_id": "trl-evidence-module",
-  "package_version": "0.1.0",
+  "package_version": "0.2.0",
   "base_id": "apctt-base-9e7fe1324bb6",
-  "declared_package_sha256": "9449ba753f3de677a200ef3af80db0dccf01d1ac5ad523f0958c156ec02991c5",
+  "declared_package_sha256": "91b6c56aec845a31805b3519bfd20e0dd501cfb3335fe261f44b455615a03ba9",
   "license": "MIT",
   "compute": {
     "device": "cpu"
